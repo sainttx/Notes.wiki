@@ -31,4 +31,4 @@ settings:
   maximum-float-amount: 2
   minimum-withdraw-amount: 10.0
   maximum-withdraw-amount: 5000.0
-  allow-right-click-to-deposit-notes: true```
+  allow-right-click-to-deposit-notes: true
